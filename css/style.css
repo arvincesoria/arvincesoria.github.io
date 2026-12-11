@@ -1,459 +1,107 @@
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Raleway:wght@400;500;700&display=swap');
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    border: none;
-}
+/* ===== RESET & BASICS ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Raleway', sans-serif; color: #312a26; }
+a { text-decoration: none; }
+img { max-width: 100%; display: block; }
+.container { width: 85%; max-width: 1200px; margin: 0 auto; }
 
-h1, h2, h3, h4, h5, h6 {
-    font-family: 'Oswald', sans-serif;
-}
+/* ===== NAVBAR ===== */
+.navbar { background: #fff; padding: 20px 0; }
+.nav-inner { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-family: 'Oswald', sans-serif; font-size: 28px; font-weight: 600; color: #96746b; }
+nav a { color: #312a26; font-weight: 500; font-size: 14px; margin-left: 20px; }
+nav a:hover { color: #c7a17a; }
 
-p {
-    font-family: 'Raleway', sans-serif;
-}
-
-.wrapper {
-    width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-/* Header Area */
-.nav {
-    overflow: hidden;
-    width: 85%;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 1em;
-    margin-bottom: 1em;
-}
-
-.nav h1 {
-    text-transform: uppercase;
-    width: 50%;
-    float: left;
-}
-
-.nav h1 a {
-    font-family: 'Oswald', sans-serif;
-    color: #96746b;
-    text-decoration: none;
-}
-
-.nav ul {
-    width: 50%;
-    float: left;
-    text-align: right;
-    padding-top: 1em;
-}
-
-.nav ul li {
-    display: inline-block;
-    margin-left: 1em;
-}
-
-.nav ul a {
-    font-family: 'Raleway', sans-serif;
-    font-weight: 700;
-    color: #312a26;
-    text-decoration: none;
-}
-
-/* Banner Area */
+/* ===== BANNER ===== */
 .banner {
-    background-image: url('images/banner-bg.jpg');
-    background-size: cover;
-    background-position: center center;
-    position: relative;
-    width: 100%;
-    height: 670px;
+  background: url(images/banner-bg.jpg) center/cover no-repeat;
+  height: 560px; display: flex; align-items: center;
+}
+.banner h1 {
+  font-family: 'Oswald', sans-serif; font-size: 56px; color: #96746b;
+  text-shadow: 2px 2px 4px #000;
+}
+.banner p { color: #fff; margin: 10px 0 20px; }
+.btn-dark { background: #312a26; color: #fff; padding: 12px 22px; font-weight: 700; font-size: 14px; display: inline-block; }
+
+/* ===== AD BOXES ===== */
+.ads { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin: 55px auto; }
+.ad-box {
+  background-size: cover; background-position: center; height: 290px;
+  padding: 0 50px; display: flex; flex-direction: column; justify-content: center;
+}
+.ad-box h2 { font-family: 'Oswald', sans-serif; color: #fff; font-size: 28px; text-shadow: 2px 2px 4px #000; }
+.ad-box a { color: #fff; font-size: 13px; font-weight: 700; text-decoration: underline; margin-top: 5px; text-shadow: 1px 1px 3px #000; }
+
+/* ===== SECTION TITLES ===== */
+.section-title { text-align: center; margin: 80px 0 30px; }
+.section-title p { color: #c7a17a; font-style: italic; font-size: 14px; }
+.section-title h2 {
+  font-family: 'Oswald', sans-serif; font-size: 22px; display: inline-block;
+  padding: 0 10px 4px; border-bottom: 2px solid #c7a17a;
 }
 
-.banner-text {
-    position: absolute;
-    top: 35%;
-    left: 7.5%;
-}
+/* ===== PRODUCTS ===== */
+.products { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.product { margin-bottom: 10px; }
+.product img { height: 290px; width: 100%; object-fit: cover; }
+.product h3 { font-family: 'Oswald', sans-serif; font-size: 16px; margin-top: 10px; }
+.stars { font-size: 10px; letter-spacing: 1px; }
+.product p { font-size: 14px; }
 
-.banner-text h2 {
-    color: #c7a17a;
-    font-size: 4em;
-    text-transform: uppercase;
-}
-
-.banner-text h2 span {
-    color: #96746b;
-}
-
-.banner-text p {
-    color: #fff;
-}
-
-.banner a {
-    text-decoration: none;
-    display: inline-block;
-    padding: 1em;
-    background-color: #312a26;
-    color: #fff;
-    font-family: 'Raleway', sans-serif;
-    font-weight: 700;
-    margin-top: 1em;
-}
-
-/* Ads Area */
-.ads {
-    width: 85%;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 4em;
-    margin-bottom: 4em;
-    overflow: hidden;
-}
-
-.ads-items {
-    width: 48.5%;
-    float: left;
-    height: 350px;
-    background-size: cover;
-    background-position: center center;
-    position: relative;
-    margin-bottom: 3%;
-}
-
-.ads-item1 {
-    margin-right: 3%;
-    background-image: url('images/ads-img1.jpg');
-}
-
-.ads-item2 {
-    background-image: url('images/ads-img2.jpg');
-}
-
-.ads-item3 {
-    margin-right: 3%;
-    background-image: url('images/ads-img3.jpg');
-}
-
-.ads-item4 {
-    background-image: url('images/ads-img4.jpg');
-}
-
-.ads-item5 {
-    margin-right: 3%;
-    background-image: url('images/ads-img5.jpg');
-}
-
-.ads-item6 {
-    background-image: url('images/ads-img6.jpg');
-}
-
-.ads-text {
-    position: absolute;
-    top: 30%;
-    left: 10%;
-    width: 45%;
-}
-
-.ads-text h3 {
-    text-transform: uppercase;
-    font-size: 2em;
-    color: #fff;
-    text-shadow: 3px 3px 6px #312a26;
-}
-
-.ads-text a {
-    display: block;
-    font-family: 'Raleway', sans-serif;
-    font-weight: 700;
-    color: #fff;
-    text-transform: uppercase;
-    margin-top: 1em;
-    text-shadow: 3px 3px 5px #312a26;
-}
-
-/* Section Headers */
-.section-header {
-    text-align: center;
-}
-
-.section-header span {
-    font-family: 'Raleway', sans-serif;
-    font-weight: 500;
-    font-style: italic;
-    color: #c7a17a;
-}
-
-.section-header h2 {
-    text-transform: uppercase;
-    color: #312a26;
-}
-
-.section-header hr {
-    background-color: #c7a17a;
-    height: 2px;
-    width: 25%;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 0.5em;
-}
-
-/* Merchandise Area */
-.merch {
-    width: 85%;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 4em;
-    margin-bottom: 4em;
-}
-
-.merch-gallery {
-    margin-top: 2em;
-    overflow: hidden;
-}
-
-.merch-items {
-    width: 24.25%;
-    float: left;
-    margin-right: 1%;
-    margin-bottom: 1%;
-}
-
-.merch-item4, .merch-item8 {
-    margin-right: 0;
-}
-
-.merch-items img {
-    width: 100%;
-    height: 370px;
-    object-fit: cover;
-}
-
-.merch-items h3 {
-    color: #312a26;
-    margin-top: 0.5em;
-}
-
-.merch-items span {
-    color: #312a26;
-}
-
-.merch-items p {
-    color: #312a26;
-}
-
-/* Discount Area */
+/* ===== DISCOUNT ===== */
 .discount {
-    width: 85%;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 4em;
-    margin-bottom: 4em;
-    background-image: url('images/discount-img.jpg');
-    background-size: cover;
-    background-position: center center;
-    height: 350px;
+  background: url(images/discount-img.jpg) center/cover no-repeat;
+  height: 290px; margin-top: 60px; color: #fff; text-align: center;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+}
+.discount p { font-style: italic; text-shadow: 1px 1px 3px #000; }
+.discount h2 { font-family: 'Oswald', sans-serif; font-size: 30px; text-shadow: 2px 2px 4px #000; margin: 5px 0 15px; }
+.btn-light { background: rgba(255,255,255,0.4); color: #fff; padding: 8px 14px; font-weight: 700; font-size: 14px; }
+
+/* ===== RESERVATION FORM ===== */
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-bottom: 60px; }
+.form-box { background: #f2f2f2; padding: 30px 25px; }
+.form-box label { display: block; font-weight: 700; font-size: 14px; margin: 15px 0 8px; }
+.form-box input, .form-box select, .form-box textarea {
+  width: 100%; padding: 10px; border: none; background: #fff; font-family: inherit;
+}
+.form-box h4 { text-align: center; margin: 25px 0 5px; font-size: 14px; }
+.radios { display: flex; justify-content: center; gap: 10px; }
+.radios label, .form-box .check { display: inline-flex; align-items: center; gap: 4px; margin: 5px 0; }
+.radios input, .check input { width: auto; }
+.cards { width: 90px; margin: 5px auto; }
+.center { text-align: center; font-weight: 700; font-size: 14px; }
+.btn-send {
+  width: 100%; background: #c7a17a; border: none; padding: 12px; margin-top: 10px;
+  font-weight: 700; cursor: pointer; font-family: inherit;
 }
 
-.discount-text {
-    text-align: center;
-    width: 50%;
-    margin-left: auto;
-    margin-right: auto;
-    padding-top: 10%;
-}
+/* ===== FOOTER ===== */
+.footer { background: url(images/footer-img.jpg) center/cover; color: #fff; padding: 50px 0; }
+.footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; }
+.footer h3 { font-family: 'Oswald', sans-serif; font-size: 18px; margin: 10px 0 15px; }
+.footer h5 { font-size: 13px; margin-top: 8px; }
+.footer small, .tan { color: #c7a17a; font-size: 13px; }
+.footer table { font-size: 13px; }
+.footer td, .footer th { padding: 1px 10px 1px 0; text-align: left; }
+.search { display: flex; }
+.search input { flex: 1; padding: 8px; border: none; }
+.search button { background: #c7a17a; border: none; padding: 8px 14px; font-weight: 700; cursor: pointer; }
 
-.discount-text span {
-    font-family: 'Raleway', sans-serif;
-    color: #fff;
-    font-style: italic;
-    text-shadow: 3px 3px 6px #312a26;
-}
+/* ===== BOTTOM BAR ===== */
+.bottom-bar { background: #19100F; color: #fff; padding: 15px 0; font-size: 14px; }
+.bottom-inner { display: flex; justify-content: space-between; align-items: center; }
+.logo-small { font-family: 'Oswald', sans-serif; font-weight: 600; }
+.socials { display: flex; gap: 6px; }
+.socials img { width: 24px; height: 24px; }
 
-.discount-text h2 {
-    font-size: 2em;
-    color: #fff;
-    text-transform: uppercase;
-    text-shadow: 3px 3px 6px #312a26;
-}
-
-.discount-text a {
-    text-decoration: none;
-    display: inline-block;
-    padding: 1em;
-    background-color: rgba(255, 255, 255, 0.5);
-    color: #312a26;
-    font-family: 'Raleway', sans-serif;
-    font-weight: 700;
-    margin-top: 1em;
-}
-
-/* Reservation Area */
-.reservation {
-    width: 85%;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 4em;
-    margin-bottom: 4em;
-}
-
-form {
-    overflow: hidden;
-}
-
-.form-group {
-    margin-top: 2em;
-    background-color: #f2f2f2;
-    float: left;
-    width: 49.5%;
-    border-radius: 5px;
-    padding: 2em;
-    height: 650px;
-}
-
-.form-group-1 {
-    margin-right: 1%;
-}
-
-form input,
-form label,
-form select,
-form textarea {
-    display: inline-block;
-    width: 100%;
-    font-family: 'Raleway', sans-serif;
-    padding: 1em;
-    margin-bottom: 1em;
-}
-
-form label {
-    font-weight: 700;
-    padding: 0;
-    margin-bottom: 0.5em;
-}
-
-.res-time {
-    text-align: center;
-}
-
-.res-time * {
-    width: auto;
-}
-
-form p {
-    margin: 1em;
-    text-align: center;
-    font-weight: 700;
-}
-
-form h3 {
-    text-align: center;
-    text-transform: uppercase;
-}
-
-.card-img {
-    background-image: url('images/reservation-cards.png');
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center center;
-    width: 150px;
-    height: 30px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.res-agreement * {
-    width: auto;
-}
-
-form #btn-send {
-    background-color: #c7a17a;
-    font-weight: 700;
-    text-transform: uppercase;
-    color: #312a26;
-    cursor: pointer;
-}
-
-/* Footer Area */
-.footer {
-    background-image: url('images/footer-img.jpg');
-    background-size: cover;
-    background-position: center center;
-    padding-top: 2em;
-    padding-bottom: 2em;
-}
-
-.footer-contents {
-    width: 85%;
-    margin-left: auto;
-    margin-right: auto;
-    overflow: hidden;
-}
-
-.footer-widgets {
-    width: 24.25%;
-    float: left;
-    margin-right: 1%;
-}
-
-.footer-widget-4 {
-    margin-right: 0;
-}
-
-.footer-widgets h3 {
-    color: #fff;
-    text-transform: uppercase;
-    text-shadow: 3px 3px 6px #312a26;
-    margin-top: 1em;
-    margin-bottom: 1em;
-}
-
-.footer-widgets h4 {
-    color: #fff;
-}
-
-.footer-widgets p {
-    color: #c7a17a;
-}
-
-.footer td,
-.footer th {
-    color: #fff;
-    font-family: 'Raleway', sans-serif;
-    text-shadow: 3px 3px 6px #312a26;
-}
-
-.footer-form * {
-    width: auto;
-}
-
-#btn-search {
-    background-color: #c7a17a;
-    font-weight: 700;
-    text-transform: uppercase;
-    cursor: pointer;
-}
-
-/* Social Footer Area */
-.footer-social {
-    color: #fff;
-    background-color: #19100F;
-    overflow: hidden;
-    padding: 1em 7.5%;
-}
-
-.social-widget {
-    width: 32.66%;
-    float: left;
-    text-align: center;
-}
-
-.social-widget img {
-    width: 1.5em;
-}
-
-.social-widget h3 {
-    text-transform: uppercase;
+/* ===== RESPONSIVE (phones/tablets) ===== */
+@media (max-width: 800px) {
+  .ads, .form-grid { grid-template-columns: 1fr; }
+  .products, .footer-grid { grid-template-columns: 1fr 1fr; }
+  .nav-inner, .bottom-inner { flex-direction: column; gap: 10px; }
+  .banner h1 { font-size: 38px; }
 }
